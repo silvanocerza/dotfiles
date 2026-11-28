@@ -45,15 +45,6 @@ if ask "Link Plasma scripts?"; then
     ln -s -f "$(pwd)/plasma/ssh-askpass.sh" ~/.config/plasma-workspace/env/ssh-askpass.sh
 fi
 
-# xfce4-terminal
-if ask "Link xfce4-terminal config?"; then
-    mkdir -p ~/.config/xfce4/terminal/colorschemes
-    ln -s -f "$(pwd)/xfce4/terminal/accels.scm" ~/.config/xfce4/terminal/accels.scm
-    ln -s -f "$(pwd)/xfce4/terminal/colorschemes/base16-gruvbox-dark-hard.theme" ~/.config/xfce4/terminal/colorschemes/base16-gruvbox-dark-hard.theme
-    ln -s -f "$(pwd)/xfce4/terminal/colorschemes/base16-solarized-light.theme" ~/.config/xfce4/terminal/colorschemes/base16-solarized-light.theme
-    ln -s -f "$(pwd)/xfce4/terminal/terminalrc" ~/.config/xfce4/terminal/terminalrc
-fi
-
 # Ghostty
 if ask "Link ghostty config?"; then
     mkdir -p ~/.config/ghostty/
