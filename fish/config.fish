@@ -182,10 +182,15 @@ if command -q hatch
     end
 end
 
-# pnpm (macOS)
+# pnpm
 if test -d $HOME/Library/pnpm
+    # macOS
     set -gx PNPM_HOME $HOME/Library/pnpm
-    set -gx PATH $PATH $PNPM_HOME
+    fish_add_path $PNPM_HOME
+else if test -d $HOME/.local/share/pnpm
+    # Linux
+    set -gx PNPM_HOME $HOME/.local/share/pnpm
+    fish_add_path $PNPM_HOME/bin
 end
 
 # Disable stupidly annoying homebrew auto updating when I just want to install a single package
