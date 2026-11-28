@@ -54,6 +54,12 @@ if ask "Link xfce4-terminal config?"; then
     ln -s -f "$(pwd)/xfce4/terminal/terminalrc" ~/.config/xfce4/terminal/terminalrc
 fi
 
+# Ghostty
+if ask "Link ghostty config?"; then
+    mkdir -p ~/.config/ghostty/
+    ln -s -f "$(pwd)/ghostty/config" ~/.config/ghostty/config
+fi
+
 # Tmux
 if ask "Link tmux config?"; then
     ln -s -f "$(pwd)/tmux/tmux.conf" ~/.tmux.conf
