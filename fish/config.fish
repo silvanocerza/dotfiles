@@ -28,6 +28,9 @@ end
 set -gx GH_TELEMETRY false
 set -gx DO_NOT_TRACK true
 
+# Fucking Vercel
+set -gx NEXT_TELEMETRY_DISABLED 1
+
 # ssh-agent: reuse a saved agent across fish sessions, start one if needed.
 # Never loads keys itself (no prompt/block): Plasma's ssh-add autostart or a
 # manual `ssh-add` handles that.

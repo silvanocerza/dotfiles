@@ -22,6 +22,9 @@ setopt magic_equal_subst
 export GH_TELEMETRY=false
 export DO_NOT_TRACK=true
 
+# Fucking Vercel
+export NEXT_TELEMETRY_DISABLED=1
+
 # Oh my zsh install path
 export ZSH=~/.oh-my-zsh
 export ZSH_CUSTOM=$ZSH/custom
